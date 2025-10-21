@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">utsptb</string>
+    <string name="clear_search">Clear search</string>
+    <string name="search_placeholder">Search for a book...</string>
+</resources>
